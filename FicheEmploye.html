@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiche d'employé</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Indie+Flower&amp;family=Knewave&amp;family=Story+Script&amp;display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="entete-site">
+
+        <div class="container entete-contenu">
+
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img/equigest-logo.png" alt="Accueil">
+                </a>
+            </div>
+
+            <nav class="navigation-accueil" aria-label="Navigation principale">
+                <a href="employe.html">Employés</a>
+                <a href="FicheEmploye.html">Créer un employé</a>
+                <a href="#">Mon compte</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main class="container accueil">
+
+        <h1>Nom de l'employé</h1>
+
+        <h2 class="equipe-employe">Informations</h2>
+
+        <section class="informations-employe">
+
+            <!-- Photo : 1/3 -->
+
+            <div class="photo-employe">
+
+                <img src="img/employes/employe-3.jpg" alt="Employé">
+
+            </div>
+
+            <!-- Informations : 2/3 -->
+
+            <div class="coordonnees">
+
+                <p>
+                    Téléphone personnel
+                    <a href="tel:+14185550101">418-555-0101</a>
+                </p>
+
+                <p>
+                    Téléphone travail
+                    <a href="tel:+14185550102">418-555-0102</a>
+                </p>
+
+                <p>
+                    Courriel
+                    <a href="mailto:nom@example.com">nom@example.com</a>
+                </p>
+
+            </div>
+
+        </section>
+
+        <h2 class="equipe-employe">Horaire</h2>
+
+        <div class="tableau-horaire">
+
+            <table class="horaire">
+
+                <!-- En-tête du tableau -->
+
+                <tr>
+                    <th>Heures</th>
+                    <th>LUN</th>
+                    <th>MAR</th>
+                    <th>MER</th>
+                    <th>JEU</th>
+                    <th>VEN</th>
+                </tr>
+
+                <!-- Première ligne -->
+
+                <tr>
+                    <th>9h à 12h</th>
+
+                    <td></td>
+                    <td rowspan="2">Télétravail</td>
+                    <td rowspan="2">Bureau</td>
+                    <td></td>
+                    <td rowspan="3">Congé</td>
+                </tr>
+
+                <!-- Deuxième ligne -->
+
+                <tr>
+                    <th>12h à 15h</th>
+
+                    <td rowspan="2">Bureau</td>
+                    <td rowspan="2">Bureau</td>
+                </tr>
+
+                <!-- Troisième ligne -->
+
+                <tr>
+                    <th>15h à 18h</th>
+
+                    <td></td>
+                    <td>Télétravail</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </main>
+
+    <footer class="pied-site">
+
+        <div class="container">
+
+            <div class="pied-contenu">
+
+                <p>© ÉquiGest · 1600, boulevard de l’Entente</p>
+
+                <a class="pied-telephone" href="tel:+15819228689">
+                    581-922-8689
+                </a>
+
+            </div>
+
+            <div class="logo">
+                <a>
+                    <img src="img/images.jpg" alt="">
+                </a>
+            </div>
+
+            <p class="pied-credits">
+                Site réalisé par Hafiz Namoro |
+                Dans le cadre du cours Interfaces Web |
+                <a href="https://cegepgarneau.ca/">Cégep Garneau</a>
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

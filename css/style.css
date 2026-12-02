@@ -1,21 +1,23 @@
-*{ box-sizing: border-box;}
+* {
+    box-sizing: border-box;
+}
 
 
 /* Typographies / Couleurs (exemples : titres, paragraphes, liens, etc.)
 ========================================================================== */
 
-body{
-	background-color: white;
-	
+body {
+    background-color: white;
+
 }
 
 /* Mise en page (positionnement)
 ========================================================================== */
 
-.container{
-	width: 90%;
-	max-width: 1200px;
-	margin: 0 auto;
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
 
@@ -25,21 +27,21 @@ body{
     display: inline-block;
     padding: 12px 24px;
     text-decoration: none;
-   
+
 }
 
-.logo img
- {
-    display:block;
+.logo img {
+    display: block;
     width: 140px;
     height: auto;
 }
 
 
 .entete-site {
-    background-color:rgb(229, 200, 35);
+    background-color: rgb(229, 200, 35);
 
 }
+
 .pied-site {
     background-color: rgb(229, 200, 35);
     color: white;
@@ -75,8 +77,7 @@ body{
     text-align: center;
 }
 
-.entete-contenu
- {
+.entete-contenu {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -86,24 +87,263 @@ body{
 }
 
 
-.navigation-accueil{
+.navigation-accueil {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
 
 }
+
 .navigation-accueil a {
-    color:rgb(13, 120, 234); 
+    color: rgb(13, 120, 234);
 }
+
+
+/* Page Employés */
+
+.entete-employes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.recherche {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.recherche input,
+.recherche button {
+    padding: 8px 12px;
+    font-size: 16px;
+}
+
+.equipe-employe {
+    background-color: rgb(229, 200, 35);
+    padding: 12px;
+}
+
+.contenu-employe {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+.carte-employe {
+    text-align: center;
+}
+
+.carte-employe img {
+    width: 100%;
+    max-width: 250px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.carte-employe p {
+    margin: 5px 0;
+}
+
+.carte-employe h3 {
+    margin: 5px 0 15px;
+}
+
+.bouton-fiche {
+    display: inline-block;
+    padding: 8px 15px;
+    border: 1px solid rgb(229, 200, 35);
+    border-radius: 5px;
+    text-decoration: none;
+    color: black;
+}
+
+.bouton-fiche:hover {
+    background-color: rgb(229, 200, 35);
+}
+
+
+
+.col33 {
+    width: 33.333333%;
+}
+
+
+
+
 
 /* Composantes générales (exemples : section, cartes, tableaux, etc.)
 ========================================================================== */
 
 
+/* Page Employés */
 
-/* Formulaires
-========================================================================== */
+.entete-employes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
 
+.recherche {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.recherche input,
+.recherche button {
+    padding: 8px 12px;
+    font-size: 16px;
+}
+
+.equipe-employe {
+    background-color: rgb(229, 200, 35);
+    padding: 12px;
+}
+
+.contenu-employe {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+.carte-employe {
+    text-align: center;
+}
+
+.carte-employe img {
+    width: 100%;
+    max-width: 250px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.carte-employe p {
+    margin: 5px 0;
+}
+
+.carte-employe h3 {
+    margin: 5px 0 15px;
+}
+
+.bouton-fiche {
+    display: inline-block;
+    padding: 8px 15px;
+    border: 1px solid rgb(229, 200, 35);
+    border-radius: 5px;
+    text-decoration: none;
+    color: black;
+}
+
+.bouton-fiche:hover {
+    background-color: rgb(229, 200, 35);
+}
+
+
+
+
+/* TP3-4 : Employés responsive */
+
+@media screen and (max-width: 1024px) {
+
+    .contenu-employe {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .entete-employes {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .contenu-employe {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* TP3-6 : Fiche d'employé
+============================================ */
+
+/* Informations */
+
+.informations-employe {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+}
+
+.photo-employe img {
+    display: block;
+    width: 100%;
+}
+
+.coordonnees p {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid gray;
+}
+
+.coordonnees a {
+    color: rgb(13, 120, 234);
+    text-decoration: none;
+    border: 1px solid rgb(13, 120, 234);
+    border-radius: 5px;
+    padding: 5px 10px;
+}
+
+
+/* Tableau horaire */
+
+.horaire {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.horaire th,
+.horaire td {
+    border: 1px solid black;
+    padding: 15px;
+}
+
+.horaire th {
+    background-color: rgb(229, 200, 35);
+}
+
+.tableau-horaire {
+    overflow-x: auto;
+}
+
+
+/* Responsive fiche employé */
+
+@media screen and (max-width: 768px) {
+
+    .informations-employe {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-employe img {
+        max-width: 250px;
+        margin: 0 auto;
+    }
+
+    .horaire th,
+    .horaire td {
+        padding: 8px;
+    }
+
+}
 
 
 /* Règles spécifiques aux pages
@@ -184,4 +424,25 @@ toujours le plus général / réutilisable possible*/
     .accueil-colonnes {
         grid-template-columns: 1fr;
     }
+}
+
+/* pagination  */
+
+.pagination {
+    margin: 30px auto;
+}
+
+.pagination a {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #bdefff;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.pagination a:hover,
+.pagination a:focus,
+.pagination .page-active {
+    background-color: #bdefff;
+    color: #193f43;
 }

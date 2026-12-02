@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
     <meta charset="UTF-8">
@@ -10,27 +10,213 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Indie+Flower&amp;family=Knewave&amp;family=Story+Script&amp;display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
 </head>
 
 <body>
 
-    <header>
+    <header class=entete-site>
+
+        <div class="container entete-contenu">
+
+            <div class="logo">
+                <a href="index.html">
+
+                    <img src="img/equigest-logo.png" alt="Acceuil">
+
+                </a>
+
+            </div>
+
+            <nav class="navigation-accueil" aria-label="Navigation principale">
+                <a href="employe.html">Employés</a>
+                <a href="FicheEmploye.html">Créeer un employé</a>
+                <a href="#">Mon compte</a>
+            </nav>
+
+        </div>
+
+
+
+
 
     </header>
-    
-    <mnain>
+
+    <main class="container accueil">
+
+        <div class="entete-employes">
+
+            <h1>Employés</h1>
+
+            <form class="recherche">
+                <label for="mot-cle">Mot clé</label>
+
+                <input type="text" id="mot-cle" name="mot-cle" placeholder="Nom, équipe, poste">
+
+                <button type="submit">Chercher</button>
+            </form>
+
+        </div>
+
+        <h2 class="equipe-employe">Équipe 1</h2>
+
+        <section class="contenu-employe">
+
+            <div class="carte-employe">
+                <a href="#">
+                    <img src="img/employes/employe-1.jpg" alt="Employé 1">
+                </a>
+                <p>Technicien</p>
+                <h3>Nom - Prénom</h3>
+                <a class="bouton-fiche" href="#">Voir la fiche</a>
+            </div>
+
+            <div class="carte-employe">
+                <a href="#">
+                    <img src="img/employes/employe-2.jpg" alt="Employé 2">
+                </a>
+                <p>Directrice</p>
+                <h3>Nom - Prénom</h3>
+                <a class="bouton-fiche" href="#">Voir la fiche</a>
+            </div>
+
+            <div class="carte-employe">
+                <a href="fiche-employe.html">
+                    <img src="img/employes/employe-3.jpg" alt="Employé 3">
+                </a>
+                <p>Programmeur</p>
+                <h3>Nom - Prénom</h3>
+                <a class="bouton-fiche" href="fiche-employe.html">
+                    Voir la fiche
+                </a>
+            </div>
+
+            <div class="carte-employe">
+                <a href="#">
+                    <img src="img/employes/employe-4.jpg" alt="Employé 4">
+                </a>
+                <p>Comptable</p>
+                <h3>Nom - Prénom</h3>
+                <a class="bouton-fiche" href="#">Voir la fiche</a>
+            </div>
+
+            <div class="carte-employe">
+                <a href="#">
+                    <img src="img/employes/employe-5.jpg" alt="Employé 5">
+                </a>
+                <p>Conseillère</p>
+                <h3>Nom - Prénom</h3>
+                <a class="bouton-fiche" href="#">Voir la fiche</a>
+            </div>
+
+            <div class="carte-employe">
+                <a href="#">
+                    <img src="img/employes/employe-6.jpg" alt="Employé 6">
+                </a>
+                <p>Gestionnaire</p>
+                <h3>Nom - Prénom</h3>
+                <a class="bouton-fiche" href="#">Voir la fiche</a>
+            </div>
+
+        </section>
+
+        <h2 class="equipe-employe">Équipe 2</h2>
+
+        <section class="contenu-employe">
+
+            <div class="carte-employe">
+                <a href="#">
+                    <img src="img/employes/employe-1.jpg" alt="Employé">
+                </a>
+                <p>Analyste</p>
+                <h3>Nom - Prénom</h3>
+                <a class="bouton-fiche" href="#">Voir la fiche</a>
+            </div>
+
+            <div class="carte-employe">
+                <a href="#">
+                    <img src="img/employes/employe-2.jpg" alt="Employé">
+                </a>
+                <p>Responsable</p>
+                <h3>Nom - Prénom</h3>
+                <a class="bouton-fiche" href="#">Voir la fiche</a>
+            </div>
+
+            <div class="carte-employe">
+                <a href="#">
+                    <img src="img/employes/employe-3.jpg" alt="Employé">
+                </a>
+                <p>Développeur</p>
+                <h3>Nom - Prénom</h3>
+                <a class="bouton-fiche" href="#">Voir la fiche</a>
+            </div>
+
+            <div class="carte-employe">
+                <a href="#">
+                    <img src="img/employes/employe-6.jpg" alt="Employé 6">
+                </a>
+                <p>Gestionnaire</p>
+                <h3>Nom - Prénom</h3>
+                <a class="bouton-fiche" href="#">Voir la fiche</a>
+            </div>
+
+              <div class="carte-employe">
+                <a href="#">
+                    <img src="img/employes/employe-6.jpg" alt="Employé 6">
+                </a>
+                <p>Gestionnaire</p>
+                <h3>Nom - Prénom</h3>
+                <a class="bouton-fiche" href="#">Voir la fiche</a>
+            </div>
+
+
+              <div class="carte-employe">
+                <a href="#">
+                    <img src="img/employes/employe-6.jpg" alt="Employé 6">
+                </a>
+                <p>Gestionnaire</p>
+                <h3>Nom - Prénom</h3>
+                <a class="bouton-fiche" href="#">Voir la fiche</a>
+            </div>
 
 
 
+        </section>
+
+        <nav class="pagination">
+            <a href="index.html">1</a>
+            <a href="employe.html" class="page-active">2</a>
+        </nav>
+
+    </main>
 
 
-    </mnain>
 
-    <footer>
+    <footer class="pied-site">
+        <div class="container">
+            <div class="pied-contenu">
+                <p>© ÉquiGest · 1600, boulevard de l’Entente</p>
 
-        
+                <a class="pied-telephone" href="tel:+15819228689">
+                    581-922-8689
+                </a>
+            </div>
+
+            <div class="logo">
+                <a>
+                    <img src="img/images.jpg" alt="">
+                </a>
+
+            </div>
+
+            <p class="pied-credits">
+                Site réalisé par Hafiz Namoro |
+                Dans le cadre du cours Interfaces Web |
+                <a href="https://cegepgarneau.ca/">Cégep Garneau</a>
+            </p>
+        </div>
     </footer>
-
 </body>
 
 </html>
