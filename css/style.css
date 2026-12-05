@@ -2,13 +2,12 @@
     box-sizing: border-box;
 }
 
-
 /* Typographies / Couleurs (exemples : titres, paragraphes, liens, etc.)
 ========================================================================== */
 
 body {
     background-color: white;
-
+    margin: 0;
 }
 
 /* Mise en page (positionnement)
@@ -20,14 +19,32 @@ body {
     margin: 0 auto;
 }
 
+.col33 {
+    width: 33.333333%;
+}
 
 /* Header / Navigations / Footer 
 ========================================================================== */
+
+/* En-tête et logo */
+
+.entete-site {
+    background-color: rgb(229, 200, 35);
+}
+
+.entete-contenu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 12px 0;
+}
+
 .logo a {
     display: inline-block;
     padding: 12px 24px;
     text-decoration: none;
-
 }
 
 .logo img {
@@ -36,15 +53,35 @@ body {
     height: auto;
 }
 
+/* Navigation principale */
 
-.entete-site {
-    background-color: rgb(229, 200, 35);
-
+.navigation-accueil {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
 }
+
+.navigation-accueil a {
+    color: #193f43;
+}
+
+/* Menu mobile */
+
+.menu-mobile {
+    display: none;
+}
+
+.menu-mobile img {
+    display: block;
+    width: 35px;
+    height: auto;
+}
+
+/* Pied de page */
 
 .pied-site {
     background-color: rgb(229, 200, 35);
-    color: white;
+    color: #193f43;
 }
 
 .pied-contenu {
@@ -61,155 +98,58 @@ body {
 }
 
 .pied-site a {
-    color: white;
+    color: #193f43;
 }
 
 .pied-telephone {
-    border: 1px solid white;
+    border: 1px solid #193f43;
     padding: 6px 10px;
     text-decoration: none;
+    border-radius: 5px;
 }
 
 .pied-credits {
     margin: 0;
-    border-top: 1px solid white;
+    border-top: 1px solid #193f43;
     padding: 12px 0;
     text-align: center;
 }
-
-.entete-contenu {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    padding: 12px 0;
-}
-
-
-.navigation-accueil {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-
-}
-
-.navigation-accueil a {
-    color: rgb(13, 120, 234);
-}
-
-
-/* Page Employés */
-
-.entete-employes {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-}
-
-.recherche {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.recherche input,
-.recherche button {
-    padding: 8px 12px;
-    font-size: 16px;
-}
-
-.equipe-employe {
-    background-color: rgb(229, 200, 35);
-    padding: 12px;
-}
-
-.contenu-employe {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 30px;
-}
-
-.carte-employe {
-    text-align: center;
-}
-
-.carte-employe img {
-    width: 100%;
-    max-width: 250px;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-}
-
-.carte-employe p {
-    margin: 5px 0;
-}
-
-.carte-employe h3 {
-    margin: 5px 0 15px;
-}
-
-.bouton-fiche {
-    display: inline-block;
-    padding: 8px 15px;
-    border: 1px solid rgb(229, 200, 35);
-    border-radius: 5px;
-    text-decoration: none;
-    color: black;
-}
-
-.bouton-fiche:hover {
-    background-color: rgb(229, 200, 35);
-}
-
-
-
-.col33 {
-    width: 33.333333%;
-}
-
-
-
-
 
 /* Composantes générales (exemples : section, cartes, tableaux, etc.)
 ========================================================================== */
 
-
-/* Page Employés */
-
-.entete-employes {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-}
-
-.recherche {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.recherche input,
-.recherche button {
-    padding: 8px 12px;
-    font-size: 16px;
-}
+/* Bandeaux de section */
 
 .equipe-employe {
     background-color: rgb(229, 200, 35);
     padding: 12px;
 }
 
-.contenu-employe {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 30px;
+/* Pagination */
+
+.pagination {
+    margin: 30px auto;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
 }
+
+.pagination a {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #bdefff;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.pagination a:hover,
+.pagination a:focus,
+.pagination .page-active {
+    background-color: #bdefff;
+    color: #193f43;
+}
+
+/* Cartes des employés */
 
 .carte-employe {
     text-align: center;
@@ -242,65 +182,6 @@ body {
 .bouton-fiche:hover {
     background-color: rgb(229, 200, 35);
 }
-
-
-
-
-/* TP3-4 : Employés responsive */
-
-@media screen and (max-width: 1024px) {
-
-    .contenu-employe {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .entete-employes {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-}
-
-@media screen and (max-width: 768px) {
-
-    .contenu-employe {
-        grid-template-columns: 1fr;
-    }
-}
-
-
-/* TP3-6 : Fiche d'employé
-============================================ */
-
-/* Informations */
-
-.informations-employe {
-    display: grid;
-    grid-template-columns: 1fr 2fr;
-    gap: 20px;
-}
-
-.photo-employe img {
-    display: block;
-    width: 100%;
-}
-
-.coordonnees p {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 10px;
-    padding: 12px 0;
-    border-bottom: 1px solid gray;
-}
-
-.coordonnees a {
-    color: rgb(13, 120, 234);
-    text-decoration: none;
-    border: 1px solid rgb(13, 120, 234);
-    border-radius: 5px;
-    padding: 5px 10px;
-}
-
 
 /* Tableau horaire */
 
@@ -324,10 +205,348 @@ body {
     overflow-x: auto;
 }
 
+/* Formulaires
+========================================================================== */
 
-/* Responsive fiche employé */
+/* Connexion */
+
+.connexion {
+    grid-area: connexion;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    background-color: #e8f1f2;
+    min-width: 0;
+}
+
+.connexion h2 {
+    margin: 0 0 6px;
+}
+
+.connexion input[type="email"],
+.connexion input[type="password"],
+.connexion button {
+    font: inherit;
+    padding: 10px 12px;
+    display: block;
+    width: 100%;
+    margin-bottom: 0.75rem;
+}
+
+.connexion button {
+    border: 0;
+    background-color: #193f43;
+    color: white;
+    cursor: pointer;
+}
+
+.connexion button:hover {
+    background-color: #266167;
+}
+
+/* Recherche */
+
+.recherche {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.recherche input,
+.recherche button {
+    padding: 8px 12px;
+    font-size: 16px;
+}
+
+.recherche input {
+    max-width: 100%;
+    min-width: 0;
+}
+
+/* Création d’un employé */
+
+.formulaire-employe {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.formulaire-employe label {
+    font-size: 16px;
+}
+
+.formulaire-employe input[type="text"],
+.formulaire-employe select {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.formulaire-employe input[type="radio"] {
+    margin-right: 8px;
+}
+
+.formulaire-employe button {
+    background-color: #e9c323;
+    color: black;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.formulaire-employe button:hover {
+    background-color: #d4ad15;
+}
+
+/* Règles spécifiques aux pages
+========================================================================== */
+
+/* À utiliser seulement si nécessaire. Les règles de styles devraient être 
+toujours le plus général / réutilisable possible*/
+
+/* Accueil : mise en page et mosaïque */
+
+.accueil {
+    padding: 24px 0;
+}
+
+.accueil h1 {
+    margin: 0 0 16px;
+}
+
+.accueil-colonnes {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        minmax(0, 1.25fr)
+        minmax(0, 1.25fr);
+
+    grid-template-areas:
+        "photo1 photo2 photo3 photo3"
+        "connexion connexion photo3 photo3"
+        "connexion connexion photo4 photo5";
+
+    gap: 16px;
+}
+
+.accueil-colonnes > img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    aspect-ratio: 4 / 3;
+}
+
+.photo-1 {
+    grid-area: photo1;
+}
+
+.photo-2 {
+    grid-area: photo2;
+}
+
+.photo-3 {
+    grid-area: photo3;
+    height: 100%;
+    min-height: 0;
+}
+
+.photo-4 {
+    grid-area: photo4;
+}
+
+.photo-5 {
+    grid-area: photo5;
+}
+
+/* Accueil : vidéo */
+
+.section-video {
+    margin-top: 30px;
+}
+
+.video-accueil {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    margin: 30px auto;
+}
+
+/* Employés : mise en page */
+
+.entete-employes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.contenu-employe {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+/* Fiche employé et mon compte : informations */
+
+.informations-employe {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 20px;
+}
+
+.photo-employe img {
+    display: block;
+    width: 100%;
+}
+
+.coordonnees p {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid gray;
+}
+
+.coordonnees a {
+    color: rgb(13, 120, 234);
+    text-decoration: none;
+    border: 1px solid rgb(13, 120, 234);
+    border-radius: 5px;
+    padding: 5px 10px;
+    overflow-wrap: anywhere;
+}
+
+/* Créer un employé : mise en page et carte */
+
+.creation-employe {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.carte-google iframe {
+    width: 100%;
+    height: 400px;
+    border: 0;
+    border-radius: 5px;
+}
+
+/* Responsive : tablette (1024 px) */
+
+@media screen and (max-width: 1024px) {
+
+    
+
+    .accueil-colonnes {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+        grid-template-areas:
+            "photo1 photo2 photo3"
+            "connexion connexion photo4"
+            "connexion connexion photo5";
+    }
+
+    .photo-3 {
+        height: auto;
+    }
+
+    
+
+    .contenu-employe {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .entete-employes {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* Responsive : mobile (768 px) */
 
 @media screen and (max-width: 768px) {
+
+    
+
+    .navigation-accueil {
+        display: none;
+    }
+
+    .menu-mobile {
+        display: block;
+    }
+
+    .entete-contenu {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+    }
+
+    .logo a {
+        padding: 10px 0;
+    }
+
+    
+
+    .accueil-colonnes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        grid-template-areas:
+            "connexion connexion"
+            "photo4 photo5";
+
+        gap: 12px;
+    }
+
+    .accueil-colonnes > .cacher-mobile {
+        display: none;
+    }
+
+    
+
+    .pied-site > .container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .pied-site > .container > .logo {
+        order: -1;
+        align-self: center;
+    }
+
+    .pied-contenu {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .pied-credits {
+        text-align: center;
+        padding: 15px;
+    }
+
+    
+
+    .contenu-employe {
+        grid-template-columns: 1fr;
+    }
+
+    .recherche {
+        width: 100%;
+    }
+
+    
 
     .informations-employe {
         grid-template-columns: 1fr;
@@ -343,111 +562,13 @@ body {
         padding: 8px;
     }
 
-}
-
-
-/* Règles spécifiques aux pages
-========================================================================== */
-/* À utiliser seulement si nécessaire. Les règles de styles devraient être 
-toujours le plus général / réutilisable possible*/
-.accueil {
-    padding: 24px 0;
-}
-
-.accueil h1 {
-    margin: 0 0 16px;
-}
-
-.accueil-colonnes {
-    display: grid;
-    grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
-    gap: 16px;
-}
-
-.colonne-accueil {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
-
-.rangee-images {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
-}
-
-.rangee-images img,
-.image-principale {
-    display: block;
-    width: 100%;
-    object-fit: cover;
-}
-
-.rangee-images img {
-    aspect-ratio: 4 / 3;
-}
-
-.image-principale {
-    flex: 1;
-    height: 0;
-    min-height: 240px;
-}
-
-.connexion {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    padding: 20px;
-    background-color: #e8f1f2;
-}
-
-.connexion h2 {
-    margin: 0 0 6px;
-}
-
-.connexion input[type="email"],
-.connexion input[type="password"],
-.connexion button {
-    font: inherit;
-    padding: 8px 12px;
-      display: block;
-    box-sizing: border-box;
-    width: 100%;
     
-    margin-bottom: 0.75rem;
-}
 
-.connexion button {
-    align-self: flex-start;
-    border: 0;
-    background-color: #193f43;
-    color: white;
-}
-
-@media (max-width: 650px) {
-    .accueil-colonnes {
+    .creation-employe {
         grid-template-columns: 1fr;
     }
-}
 
-/* pagination  */
-
-.pagination {
-    margin: 30px auto;
-}
-
-.pagination a {
-    display: inline-block;
-    padding: 8px 16px;
-    border: 1px solid #bdefff;
-    border-radius: 5px;
-    text-decoration: none;
-}
-
-.pagination a:hover,
-.pagination a:focus,
-.pagination .page-active {
-    background-color: #bdefff;
-    color: #193f43;
+    .carte-google iframe {
+        height: 300px;
+    }
 }

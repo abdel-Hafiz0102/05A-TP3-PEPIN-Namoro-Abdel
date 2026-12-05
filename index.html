@@ -1,12 +1,16 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Acceuil</title>
+    <title>Accueil</title>
+    <link rel="icon" href="img/favicon.png" type="image/png">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link
         href="https://fonts.googleapis.com/css2?family=Indie+Flower&amp;family=Knewave&amp;family=Story+Script&amp;display=swap"
         rel="stylesheet">
@@ -16,109 +20,143 @@
 
 <body>
 
-    <header class=entete-site>
+    <header class="entete-site">
+
         <div class="container entete-contenu">
 
             <div class="logo">
                 <a href="index.html">
-
-                    <img src="img/equigest-logo.png" alt="Acceuil">
-
+                    <img src="img/equigest-logo.png" alt="Accueil">
                 </a>
-
             </div>
 
             <nav class="navigation-accueil" aria-label="Navigation principale">
+
                 <a href="employe.html">Employés</a>
-                <a href=" ">Créeer un employé</a>
-                <a href="FicheEmploye.html">Mon compte</a>
+                <a href="creer-employe.html">Créer un employé</a>
+                <a href="MonCompte.html">Mon compte</a>
+
             </nav>
+
+            <a href="#" class="menu-mobile">
+                <img src="img/menu-mobile.svg" alt="Menu">
+            </a>
 
         </div>
 
     </header>
 
-
     <main class="container accueil">
-        <h1>Une équipe, une gestion simplifiée!</h1>
+
+        <h1>Une équipe, une gestion simplifiée !</h1>
 
         <div class="accueil-colonnes">
 
-            <!-- Colonne gauche : deux photos et le formulaire -->
-            <div class="colonne-accueil">
-                <div class="rangee-images">
-                    <img src="img/employes/employe-1.jpg" alt="">
-                    <img src="img/employes/employe-2.jpg" alt="">
-                </div>
+            <img class="photo-1 cacher-mobile"
+                 src="img/employes/employe-1.jpg" alt="">
 
-                <form class="connexion" aria-labelledby="titre-connexion">
-                    <h2 id="titre-connexion">Connexion</h2>
+            <img class="photo-2 cacher-mobile"
+                 src="img/employes/employe-2.jpg" alt="">
 
-                    <label for="courriel">Courriel</label>
-                    <input type="email" id="courriel" name="courriel">
+            <img class="photo-3 cacher-mobile"
+                 src="img/employes/employe-3.jpg" alt="">
 
-                    <label for="mot-de-passe">Mot de passe</label>
-                    <input type="password" id="mot-de-passe" name="mot-de-passe">
 
-                    <label class="souvenir">
-                        <input type="checkbox" name="souvenir">
-                        Se souvenir de moi
-                    </label>
+            <form class="connexion"
+                  aria-labelledby="titre-connexion"
+                  action="https://httpbin.org/post"
+                  method="post">
 
-                    <button type="button">Se connecter</button>
-                </form>
-            </div>
+                <h2 id="titre-connexion">Connexion</h2>
 
-            <!-- Colonne droite : la grande photo et deux petites photos -->
-            <div class="colonne-accueil">
-                <img class="image-principale" src="img/employes/employe-3.jpg" alt="">
+                <label for="courriel">Courriel</label>
 
-                <div class="rangee-images">
-                    <img src="img/employes/employe-4.jpg" alt="">
-                    <img src="img/employes/employe-5.jpg" alt="">
-                </div>
-            </div>
+                <input type="email"
+                       id="courriel"
+                       name="courriel"
+                       required>
+
+                <label for="mot-de-passe">Mot de passe</label>
+
+                <input type="password"
+                       id="mot-de-passe"
+                       name="mot-de-passe"
+                       required>
+
+                <label class="souvenir">
+                    <input type="checkbox" name="souvenir">
+                    Se souvenir de moi
+                </label>
+
+                <button type="submit">Se connecter</button>
+
+            </form>
+
+            <img class="photo-4"
+                 src="img/employes/employe-4.jpg" alt="">
+
+            <img class="photo-5"
+                 src="img/employes/employe-5.jpg" alt="">
 
         </div>
 
-        <nav class="pagination" aria-label="Navigation entre les pages">
+      
+
+        <section class="section-video">
+
+            <h2>Découvrez les fonctionnalités</h2>
+
+            <video class="video-accueil"
+                   src="video/Video-TP3.mp4"
+                   autoplay muted loop playsinline>
+            </video>
+
+        </section>
+
+        <nav class="pagination">
             <a href="index.html">1</a>
             <a href="employe.html">2</a>
+            <a href="creer-employe.html">3</a>
+            <a href="MonCompte.html">4</a>
         </nav>
 
     </main>
 
-
+ 
 
     <footer class="pied-site">
+
         <div class="container">
+
             <div class="pied-contenu">
+
                 <p>© ÉquiGest · 1600, boulevard de l’Entente</p>
 
                 <a class="pied-telephone" href="tel:+15819228689">
                     581-922-8689
                 </a>
+
             </div>
 
             <div class="logo">
-                <a>
-                    <img src="img/images.jpg" alt="">
+
+                <a href="https://cegepgarneau.ca/">
+                    <img src="img/images.jpg" alt="Cégep Garneau">
                 </a>
 
             </div>
 
             <p class="pied-credits">
+
                 Site réalisé par Hafiz Namoro |
                 Dans le cadre du cours Interfaces Web |
                 <a href="https://cegepgarneau.ca/">Cégep Garneau</a>
+
             </p>
+
         </div>
+
     </footer>
-
-
-
-
-
 
 </body>
 
