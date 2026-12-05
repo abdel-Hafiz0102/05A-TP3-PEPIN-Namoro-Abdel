@@ -411,6 +411,11 @@ toujours le plus général / réutilisable possible*/
 .connexion button {
     font: inherit;
     padding: 8px 12px;
+      display: block;
+    box-sizing: border-box;
+    width: 100%;
+    
+    margin-bottom: 0.75rem;
 }
 
 .connexion button {
